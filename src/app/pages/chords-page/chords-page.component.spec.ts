@@ -655,7 +655,7 @@ describe('ChordsPageComponent', () => {
       expect(
         (page.localeText() as Record<string, string>)['noRowsToShow'],
       ).toBe('沒有和弦可顯示');
-      language.set('uiLanguage', UiLanguage.JP);
+      language.set('uiLanguage', UiLanguage.JA);
       expect(
         (page.localeText() as Record<string, string>)['noRowsToShow'],
       ).toBe('表示する和音がありません');

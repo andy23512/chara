@@ -239,7 +239,7 @@ export class ChordsPageComponent implements OnInit {
         return { ...AG_GRID_LOCALE_EN, noRowsToShow: 'No Chords To Show' };
       case UiLanguage.ZH_TW:
         return { ...AG_GRID_LOCALE_TW, noRowsToShow: '沒有和弦可顯示' };
-      case UiLanguage.JP:
+      case UiLanguage.JA:
         return {
           ...AG_GRID_LOCALE_JP,
           noRowsToShow: '表示する和音がありません',
